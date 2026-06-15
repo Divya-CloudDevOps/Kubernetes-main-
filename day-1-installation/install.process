@@ -46,12 +46,12 @@ You can follow same procedure in the official  AWS document [Getting started wit
    
    example:
    eksctl create cluster --name naresh \
-      --region us-east-2 \
+      --region ap-south-2 \
    --node-type t2.small \
 
  ```sh
    eksctl create cluster --name naresh  \
-   --region us-east-1 \
+   --region ap-south-2 \
    --node-type t2.medium \
    --nodes-min 2 \
    --nodes-max 6
